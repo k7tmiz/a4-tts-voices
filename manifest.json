@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-18T00:00:00Z",
+  "voices": [
+    {
+      "id": "vits-piper-en_US-amy-low",
+      "lang": "en-US",
+      "name": "Piper Amy (en-US, low)",
+      "size": 67095344,
+      "sha256": "c70f5284a09a7fd4ed203b39b2ff51cac1432b422b852eb647b481dade3cf639",
+      "url": "https://github.com/k7tmiz/a4-tts-voices/releases/download/v1/vits-piper-en_US-amy-low.tar.bz2",
+      "version": "1",
+      "model": "vits-piper-en_US-amy-low/en_US-amy-low.onnx",
+      "tokens": "vits-piper-en_US-amy-low/tokens.txt",
+      "lexicon": null,
+      "data_dir": "vits-piper-en_US-amy-low/espeak-ng-data",
+      "default": true
+    },
+    {
+      "id": "vits-mms-spa",
+      "lang": "es",
+      "name": "MMS Spanish (spa)",
+      "size": 107732096,
+      "sha256": "fcc16a2ba9370b6ad955e012c59966f695e4bbb81e151c34f31125e4100b9462",
+      "url": "https://github.com/k7tmiz/a4-tts-voices/releases/download/v1/vits-mms-spa.tar.bz2",
+      "version": "1",
+      "model": "vits-mms-spa/model.onnx",
+      "tokens": "vits-mms-spa/tokens.txt",
+      "lexicon": null,
+      "data_dir": null,
+      "default": true
+    }
+  ]
+}
